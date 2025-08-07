@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カタカナ- 日本語勉強ウェブサイト</title>
+    <link rel="stylesheet" href="katakana.css">
+</head>
+<body>
+    <header>
+        <h1>カタカナを学ぼう</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="hiragana.html">ひらがな</a></li>
+                <li><a href="katakana.html">カタカナ</a></li>
+                <li><a href="kanji.html">漢字</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hiragana">
+            <h2>ひらがな</h2>
+            <p>ひらがなは日本語の基本的な文字の一つです。クリックして詳細情報を見てください。</p>
+            
+            <div class="characters">
+                <span class="hiragana-char" data-char="ア" data-image="k0a.img" data-audio="audio/a.mp3">ア</span>
+                <span class="hiragana-char" data-char="イ" data-image="images/i.png" data-audio="audio/i.mp3">イ</span>
+                <!-- 他のひらがなも同様に追加 -->
+            </div>
+        </section>
+        <section id="details" class="hidden">
+            <h3 id="character-title"></h3>
+            <img id="character-image" src="" alt="ひらがなの書き方">
+            <button id="play-audio">読み方を再生</button>
+            <audio id="character-audio" src=""></audio>
+            <button id="close-details">閉じる</button>
+        </section>
+    </main>
+    <footer>
+        <p>© 2024 日本語勉強ウェブサイト</p>
+    </footer>
+    <script src="katakana.js"></script>
+</body>
+</html>
